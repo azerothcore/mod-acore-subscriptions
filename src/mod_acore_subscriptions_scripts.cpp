@@ -6,6 +6,7 @@
 #include "Player.h"
 #include "Config.h"
 #include "Subscriptions.h"
+#include "WorldSession.h"
 
 class mod_acore_subscriptions_playerscript : public PlayerScript
 {
