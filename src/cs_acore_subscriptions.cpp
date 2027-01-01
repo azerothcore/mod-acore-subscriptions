@@ -5,6 +5,7 @@
 #include "AccountMgr.h"
 #include "CharacterCache.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "Subscriptions.h"
 
 using namespace Acore::ChatCommands;
