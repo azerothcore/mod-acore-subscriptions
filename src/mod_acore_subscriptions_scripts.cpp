@@ -5,6 +5,7 @@
 #include "ScriptMgr.h"
 #include "Player.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Subscriptions.h"
 #include "WorldSession.h"
 
